@@ -65,7 +65,9 @@ function getWorkarea() {
   }
 
   try {
-    let kwinClientArea = workspace.clientArea(KWin.WorkArea, window);
+    // MaximizeArea = work area of the screen the window is on (minus panels).
+    // WorkArea would span the whole desktop across all monitors.
+    let kwinClientArea = workspace.clientArea(KWin.MaximizeArea, window);
     if (!kwinClientArea || kwinClientArea.width <= 0 || kwinClientArea.height <= 0) {
       log("Invalid workarea data");
       return null;

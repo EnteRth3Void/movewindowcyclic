@@ -129,6 +129,9 @@ GPL-3.0 License - see [LICENSE](LICENSE) for details.
 
 ## 📝 Changelog
 
+### Version 1.1
+- Fix multi-monitor setups: window positions and sizes are now calculated from the monitor the window is on, instead of treating all monitors as one large screen
+
 ### Version 1.0
 - Initial release
 - 9 different window positions
